@@ -10,7 +10,7 @@ body {
     padding: 0;
     color: var(--primaryColour);
     background-color: var(--secondaryColour);
-    font-family: Inter, sans-serif, Helvetica Neue, Helvetica, Arial;
+    font-family: saira Condensed, sans-serif, Helvetica Neue, Helvetica, Arial;
 }
 
 .headerRelief{
@@ -51,9 +51,10 @@ body {
         font-weight: bold;
     }
     .headerPages a{
-        margin: 10px 20px;
+        margin: 0px 20px;
         color: var(--secondaryColour);
         text-decoration: none;
+        font-size: 20px;
     }
     .headerPages p{
         margin: 0;
@@ -120,7 +121,7 @@ body {
         color: var(--secondaryColour);
         text-decoration: none;
         font-weight: bold;
-        font-size: 20px;
+        font-size: 25px;
     }
     .sideNavPages a:hover{
         text-decoration: underline;
@@ -131,12 +132,13 @@ body {
         flex-wrap: nowrap;
         justify-content: center;
         align-items: center;
-        height: 40px;
-        margin: 50px 50px;
+        height: 50px;
+        margin: 50px 30px;
         background-color: var(--secondaryColour);
         color: var(--primaryColour);
         text-decoration: none;
         font-weight: bold;
+        font-size: 25px;
     }
 
 /* Content */
@@ -163,6 +165,7 @@ body {
     .biography{
         color: var(--primaryColour);
         text-align: center;
+        font-family: Saira Condensed;
     }
     .biography h1{
         font-size: 50px;
