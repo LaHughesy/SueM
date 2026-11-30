@@ -6,60 +6,20 @@
     <title>SueM</title>
     <link rel="stylesheet" href="styles/styles.css">
     <script src="scripts/JS/jquery-4.0.0.min.js"></script>
+    <script>
+        $(function(){
+            $(".headerIncl").load("scripts/HTML/header.html");
+        });
+    </script>
 </head>
 <body>
     <!-- HEADER -->
-    <div class="headerRelief"></div>
-    <div class="header">
-
-        <div class="headerLogo">
-            <img src="images/SueLogo.png" alt="test">
-        </div>
-
-        <div class="headerPages">
-            <a href="index.html">
-                <p>HOME</p>
-            </a>
-            <a href="scripts/HTML/podcasts.html">
-                <p>PODCASTS</p>
-            </a>
-            <a href="scripts/HTML/lectures.html">
-                <p>LECTURES</p>
-            </a>
-            <a href="scripts/HTML/studies.html">
-                <p>STUDIES</p>
-            </a>
-            <a href="scripts/HTML/masterclasses.html">
-                <p>MASTERCLASSES</p>
-            </a>
-            <a href="scripts/HTML/workshops.html">
-                <p>WORKSHOPS</p>
-            </a>
-        </div>
-
-        <a href="scripts/HTML/contacts.html" class="headerContact">
-            <p>CONTACT US</p>
-        </a>
-        <div id="sideNavBtn" onclick="openNav()">&#9776;</div>
-    </div>
-
-    <!-- SIDENAV -->
-    <div id="sideNav">
-        <div onclick="closeNav()" id="sideNavCloseBtn">&#x1F7A9</div>
-        <div class="sideNavPages">
-            <a href="index.html"> HOME </a>
-            <a href="scripts/HTML/podcasts.html"> PODCASTS </a>
-            <a href="scripts/HTML/lectures.html"> LECTURES </a>
-            <a href="scripts/HTML/studies.html"> STUDIES </a>
-            <a href="scripts/HTML/masterclasses.html"> MASTERCLASSES </a>
-            <a href="scripts/HTML/workshops.html"> WORKSHOPS </a>
-        </div>
-        <a href="scripts/HTML/contacts.html" class="sideNavContact"> CONTACT US </a>
-    </div>
-
+    <div class="headerIncl"></div>
     <!-- CONTENT -->
     <div class="content">
-        <div class="imageSpread"></div>
+        <div class="imageSpread">
+            <div></div>
+        </div>
         <div class="biography">
             <h1>BIOGRAPHY</h1>
             <p>

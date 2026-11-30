@@ -1,6 +1,6 @@
 :root{
     --primaryColour: rgb(255,255,255);
-    --secondaryColour: rgb(29, 29, 29);
+    --secondaryColour: rgb(75, 30, 60);
     --tertiaryColour: rgb(7, 7, 7);
     --accentColour: rgb(184, 79, 149);
 }
@@ -34,10 +34,12 @@ body {
 
     /* Logo */
     .headerLogo{
-        height: 140%;
+        height: 80%;
     }
-    .headerLogo img{
+    .headerLogo svg{
         height: 100%;
+        color: var(--secondaryColour);
+        /* background-image: url(../images/SueLogo.png); */
     }
 
     /* Page Links */
@@ -150,6 +152,11 @@ body {
         background-position: center;
         background-color: var(--secondaryColour);
         height: 500px;
+    }
+    /* TOP GRADIENT */
+    .imageSpread div{
+        height: 15%;
+        background-image: linear-gradient(to bottom, rgba(24, 24, 24, 0.575),rgba(255, 255, 255, 0));
     }
 
     /* Biography */
