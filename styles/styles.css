@@ -39,7 +39,7 @@ body {
     .headerLogo svg{
         height: 100%;
         color: var(--secondaryColour);
-        /* background-image: url(../images/SueLogo.png); */
+        background-image: url(/images/SueLogo.png);
     }
 
     /* Page Links */
@@ -147,7 +147,7 @@ body {
 
     /* Main Image */
     .imageSpread{
-        background-image: url(../images/physio.jpg);
+        background-image: url(/images/physio.jpg);
         background-size: 100%;
         background-position: center;
         background-color: var(--secondaryColour);
